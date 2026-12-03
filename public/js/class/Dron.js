@@ -5,7 +5,7 @@ const tamanios = Object.keys(Tamanio);
 const bichosId = new Set();
 const maxBichos = config.bichos.max;
 
-class Bicho {
+class Dron {
   constructor() {
     this.tamanio = tamanios[Math.floor(Math.random() * tamanios.length)];
     this.vivo = true;
@@ -35,8 +35,8 @@ class Bicho {
   }
 
   toString() {
-    return `Bicho con id: ${this.id} | Vivo: ${this.vivo ? "Sí" : "No"} | Tamaño: ${this.tamanio}`;
+    return `Dron con id: ${this.id} | Vivo: ${this.vivo ? "Sí" : "No"} | Tamaño: ${this.tamanio}`;
   }
 }
 
-export { Bicho };
+export { Dron };

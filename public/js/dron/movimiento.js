@@ -1,4 +1,4 @@
-// Buscamos la imagen del soldado y empezamos por el primer fotograma.
+// Buscamos la imagen del dron y empezamos por el primer fotograma.
 const dron = document.getElementById("dron");
 let fotograma = 1;
 
