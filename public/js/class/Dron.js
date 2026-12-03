@@ -10,7 +10,7 @@ class Dron {
     this.tamanio = tamanios[Math.floor(Math.random() * tamanios.length)];
     this.vivo = true;
     this.id = this.generarId();
-    this.imagen = "1";
+    this.fotograma = "1";
   }
 
   generarId() {

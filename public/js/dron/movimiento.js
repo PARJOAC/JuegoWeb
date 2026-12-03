@@ -1,10 +1,12 @@
-// Buscamos la imagen del dron y empezamos por el primer fotograma.
-const dron = document.getElementById("dron");
+// Empezamos por el primer fotograma.
 let fotograma = 1;
 
-// Cambiamos de imagen cada 200 milisegundos para crear la animación.
+// Cambiamos la imagen de todos los drones cada 200 milisegundos.
 setInterval(() => {
-  // El resto de dividir entre 8 hace que después del fotograma 4 vuelva al 1.
+  // Después del fotograma 8 volvemos al 1.
   fotograma = (fotograma % 8) + 1;
-  dron.src = `public/img/dron/${fotograma}.png`;
+  const drones = document.getElementsByClassName("dron");
+  for (const dron of drones) {
+    dron.src = `public/img/dron/${fotograma}.png`;
+  }
 }, 200);
