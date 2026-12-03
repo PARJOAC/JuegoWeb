@@ -1,0 +1,30 @@
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+#fondo {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+#soldado {
+  position: fixed;
+  left: 10%;
+  bottom: 5%;
+  width: min(180px, 30vw);
+  height: auto;
+}
+
+#dron {
+  position: fixed;
+  left: 80%;
+  bottom: 60%;
+  width: min(150px, 30vw);
+  height: auto;
+}
