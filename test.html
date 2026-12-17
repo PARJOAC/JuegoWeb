@@ -1,21 +1,34 @@
 <!doctype html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>Bichos</title>
     <link rel="stylesheet" href="public/css/style.css" />
     <script type="module" src="public/js/index.js"></script>
   </head>
   <body>
-    <img id="fondo" src="public/img/fondo.gif" draggable="false" />
-    <img
-      id="soldado"
-      src="public/img/soldado/1.png"
-      alt="Soldado"
-      draggable="false"
-    />
-
-    <img id="dron" class="dron" src="public/img/dron/1.png" alt="Dron" />
+    <img id="fondo" src="public/img/fondo.gif" alt="" draggable="false" />
+    <header id="marcador">
+      <h1>Bichos</h1>
+      <div class="datos">
+        <span>Puntos: <strong id="lPuntos">0</strong></span>
+        <span>Nivel: <strong id="lNivel">-</strong></span>
+        <span>Bichos vivos: <strong id="lVivos">0</strong></span>
+      </div>
+      <nav aria-label="Seleccionar nivel">
+        <button type="button" data-nivel="1">Nivel 1</button>
+        <button type="button" data-nivel="2">Nivel 2</button>
+        <button type="button" data-nivel="3">Nivel 3</button>
+        <button type="button" data-nivel="4">Nivel 4</button>
+        <button type="button" data-nivel="5">Nivel 5</button>
+      </nav>
+      <p id="lMensaje" role="status" aria-live="polite">Elige un nivel para empezar.</p>
+    </header>
+    <main id="zona-juego" aria-label="Zona de juego"></main>
+    <footer id="pie">
+      <img id="soldado" src="public/img/soldado/1.png" alt="Soldado" draggable="false" />
+      <span>¡Haz clic en los bichos antes de que escapen!</span>
+    </footer>
   </body>
 </html>

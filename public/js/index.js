@@ -1,12 +1,8 @@
-import { Dron } from "./class/Dron.js";
+const APP_SEED = 4092;
 
-//Movimiento del soldado y el dron
+import { Juego } from "./class/Juego.js";
 import "./soldado/movimiento.js";
-import "./dron/movimiento.js";
 
-// Estilo del raton
-import "./raton/estilo.js";
-
-const bicho = new Dron(true);
-
-console.log(bicho.toString());
+// Creamos una única partida; los bichos acceden a ella mediante su referencia.
+const juego = new Juego();
+juego.iniciar();
